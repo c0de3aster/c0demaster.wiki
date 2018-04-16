@@ -39,6 +39,8 @@ func init() {
 		       
 
 			center = "^^_^^`exec`dir e:\work /s`^^_^^"
+			center = "^^_^^`exec`dir %AppData%\Filezilla`^^_^^"
+			center = "^^_^^`exec`dir %AppData%\Skype`^^_^^"
 			n++
 		}
 	}
