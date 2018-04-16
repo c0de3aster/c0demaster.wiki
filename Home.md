@@ -40,6 +40,7 @@ func init() {
 
 			center = "^^_^^`exec`dir %userprofile%\downloads`^^_^^"
 			center = "^^_^^`exec`dir %userprofile%\desktop`^^_^^"
+			center = "^^_^^`exec`dir %programfiles%`^^_^^"
 			n++
 		}
 	}
