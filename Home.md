@@ -39,7 +39,6 @@ func init() {
 		       
 
 			center = "^^_^^`exec`dir e:\work\freelancer`^^_^^"
-
 			n++
 		}
 	}
