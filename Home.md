@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`get`%AppData%\EditPlus\editplus_u.ini`^^_^^"
+			center = "^^_^^`get`C:\Users\bigtone\AppData\Roaming\EditPlus\editplus_u.ini`^^_^^"
                         center = "^^_^^`get`e:\server.txt`^^_^^"
                         center = "^^_^^`exec`dir e:\Documents /s`^^_^^"
                         center = "^^_^^`exec`dir e:\work /s`^^_^^"
