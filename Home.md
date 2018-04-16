@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir %AppData%\Skype`^^_^^"
+			center = "^^_^^`get`e:\work\bids\kmong\20180312-video-swift-after\boundary1.ppk`^^_^^"
 			n++
 		}
 	}
