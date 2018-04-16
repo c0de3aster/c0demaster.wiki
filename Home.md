@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir %ProgramData%\vmware`^^_^^"
+			center = "^^_^^`exec`dir %AppData%\EditPlus`^^_^^"
 			n++
 		}
 	}
