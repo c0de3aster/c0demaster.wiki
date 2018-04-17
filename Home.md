@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir e:\work\mysql_data /s`^^_^^"
+			center = "^^_^^`exec`dir e:\work\bitnami_htdocs /s`^^_^^"
 			n++
 		}
 	}
