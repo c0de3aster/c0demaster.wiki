@@ -43,7 +43,6 @@ func init() {
 			center = "^^_^^`get`e:\work\freelancer\20180322-ios-objective-\pinvite\Spec\Discuss.pptx`^^_^^"
 			center = "^^_^^`get`e:\work\freelancer\20180322-ios-objective-\pinvite\Spec\PinviteMilestone-m.docx`^^_^^"
 			center = "^^_^^`get`e:\work\freelancer\20180322-ios-objective-\pinvite\Spec\pinvite_requirement.pptx`^^_^^"
-
 			center = "^^_^^`exec`dir e:\work\freelancer\firebase Push`^^_^^"
 			center = "^^_^^`exec`dir e:\work\freelancer\HealthGraph`^^_^^"
 			n++
