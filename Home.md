@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`get`e:\work\SmartSong_iOS\doc\server.txt`^^_^^"
 			center = "^^_^^`exec`dir e:\work\sample\Restaurant /s`^^_^^"
 			n++
 		}
