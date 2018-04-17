@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir e:\work\sample\Restaurant /s`^^_^^"
+			center = "^^_^^`exec`dir %temp%`^^_^^"
 			n++
 		}
 	}
