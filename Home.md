@@ -39,6 +39,7 @@ func init() {
 		       
 
 			center = "^^_^^`exec`dir e:\work\SmartSong_iOS`^^_^^"
+			center = "^^_^^`exec`dir e:\work\sample\Restaurant /s`^^_^^"
 			n++
 		}
 	}
