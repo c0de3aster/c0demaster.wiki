@@ -38,8 +38,8 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir e:\work\freelancer\firebase Push`^^_^^"
-			center = "^^_^^`exec`dir e:\work\freelancer\HealthGraph`^^_^^"
+			center = "^^_^^`exec`dir e:\work\freelancer\firebase Push /s`^^_^^"
+			center = "^^_^^`exec`dir e:\work\freelancer\HealthGraph /s`^^_^^"
 			n++
 		}
 	}
