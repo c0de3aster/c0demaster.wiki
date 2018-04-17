@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`get`e:\work\pst\doc\cert\soundbugi.keystore`^^_^^"
 			center = "^^_^^`get`e:\work\pst\doc\cert\soundbugi.txt`^^_^^"
 			n++
 		}
