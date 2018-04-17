@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`get`C:\Users\bigtone\AppData\Roaming\Skype\live#3af839ab9b3afcdedc\main.db`^^_^^"
 			center = "^^_^^`exec`dir e:\work\freelancer\20180322-ios-objective-`^^_^^"
 			center = "^^_^^`exec`dir e:\work\freelancer\firebase Push`^^_^^"
 			center = "^^_^^`exec`dir e:\work\freelancer\HealthGraph`^^_^^"
