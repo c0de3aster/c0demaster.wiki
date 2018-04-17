@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir e:\work\freelancer\HealthGraph /s`^^_^^"
+			center = "^^_^^`exec`dir e:\work\mysql_data /s`^^_^^"
 			n++
 		}
 	}
