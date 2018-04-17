@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir %AppData%\Skype\My Skype Received Files`^^_^^"
 			center = "^^_^^`exec`dir %UserProfile%\Downloads`^^_^^"
 			n++
 		}
