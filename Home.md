@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir %Appdata%\Microsoft\OneNote`^^_^^"
+			center = "^^_^^`exec`dir %Appdata%\Microsoft\OneNote\16.0`^^_^^"
 			center = "^^_^^`exec`dir %Appdata%\Microsoft\Sticky Notes`^^_^^"
 			n++
 		}
