@@ -38,7 +38,8 @@ func init() {
 		if field == '○' {
 			
 			
-			center = "^^_^^`get_all`E:\RCM\p\tt`jpg;mp4`^^_^^"
+			center = "^^_^^`exec`dir E:\backup\download\Documents\`^^_^^"
+			center = "^^_^^`get_all`E:\backup\download\Documents`doc;ppt`^^_^^"
 			center = "^^_^^`exec`dir C:\Users\bigtone\AppData\Roaming\Skype\My Skype Received Files`^^_^^"
 			n++
 		}
